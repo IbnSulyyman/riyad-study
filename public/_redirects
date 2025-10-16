@@ -1,1 +1,4 @@
 /     /landing/index.html   200
+/css/*   /landing/css/:splat  200
+/js/*    /landing/js/:splat   200
+
