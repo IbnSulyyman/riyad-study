@@ -8,5 +8,5 @@
 # 3. EXISTING ASSET REWRITES for the landing page
 /css/* /landing/css/:splat     200
 /js/* /landing/js/:splat      200
-/images/* /landing/images/:splat  200
-/videos/* /landing/videos/:splat  200
+/images/* /landing/image/:splat  200
+/videos/* /landing/video/:splat  200
