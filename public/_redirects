@@ -1,8 +1,12 @@
-# 1. Direct the root to the Next.js entry point
-/   /main   301!
+# 1. SERVE STATIC LANDING PAGE AT ROOT (/)
+/   /landing/index.html   200
 
-/landing    /landing/index.html 200
-/css/*      /landing/css/:splat 200
-/js/*       /landing/js/:splat  200
-/images/*   /landing/images/:splat 200
-/videos/*   /landing/videos/:splat 200
+# 2. NEXT.JS ENTRY POINT
+# Your Next.js app is already deployed and working at /main, 
+# so no explicit redirect is needed here.
+
+# 3. EXISTING ASSET REWRITES for the landing page
+/css/* /landing/css/:splat     200
+/js/* /landing/js/:splat      200
+/images/* /landing/images/:splat  200
+/videos/* /landing/videos/:splat  200
