@@ -3,3 +3,5 @@
 /js/*    /landing/js/:splat   200
 /image/* /landing/image/:splat  200
 /video/* /landing/video/:splat  200
+
+/main/*   /.netlify/functions/next 200
