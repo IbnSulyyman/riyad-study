@@ -1,3 +1,6 @@
+# 1. Direct the root to the Next.js entry point
+/   /main   301!
+
 /landing    /landing/index.html 200
 /css/*      /landing/css/:splat 200
 /js/*       /landing/js/:splat  200
