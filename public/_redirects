@@ -8,4 +8,4 @@
 /js/* /landing/js/:splat      200
 
 /image/* /landing/image/:splat  200  <-- ***FIXED: CHANGED FROM /images/* to /image/* ***
-/videos/* /landing/video/:splat  200  <-- This also needs to be /video/* (singular)
+/videos/* /landing/videos/:splat  200  <-- This also needs to be /videos/* (singular)
