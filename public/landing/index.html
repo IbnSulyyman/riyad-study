@@ -49,10 +49,6 @@
   <link href="css/css2_family_plus_jakarta_sans_ital_wght_0_400_0_500_0_600_1_400_display_swap" rel="stylesheet">
   <link href="css/css2_family_plus_jakarta_sans_ital_wght_0_300_0_400_0_500_0_600_1_400_display_swap" rel="stylesheet">
   <script src="js/polyfills_78c92fac7aa8fdd8.js" nomodule=""></script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
 </head>
 
 <body class="appear-animate body">
@@ -516,35 +512,19 @@
         </section>
          <script>
     // Initialize Rellax after the content is loaded
-    document.addEventListener('DOMContentLoaded', () => {
+    //document.addEventListener('DOMContentLoaded', () => {
       // ... (The rest of your initialization block)
-      if (window.Rellax) {
-        var rellax = new Rellax('.section-showcases-column', {
+      //if (window.Rellax) {
+        //var rellax = new Rellax('.section-showcases-column', {
           // The elements are already in the DOM by the time DOMContentLoaded fires
-        });
-        console.log("Rellax initialized for parallax columns.");
-      } else {
-        console.warn("Rellax.js not found. Parallax effect will not work.");
-      }
-    });
+        //});
+        //console.log("Rellax initialized for parallax columns.");
+      //} else {
+        //console.warn("Rellax.js not found. Parallax effect will not work.");
+      //}
+    //});
   </script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      $('.owl-carousel').owlCarousel({
-        items: 1,
-        loop: true,
-        autoplay: true,
-        autoplayTimeout: 7000,
-        autoplayHoverPause: false,
-        dots: true,
-        nav: true,
-        navText: [
-          '<svg xmlns="http://www.w3.org/2000/svg" width="27px" height="57px" viewBox="0 0 27 57" fill="currentColor"><path d="M5.005,28.500 L27.000,54.494 L24.000,56.994 L0.005,28.500 L24.000,0.006 L27.000,2.506 L5.005,28.500 Z"></path></svg>',
-          '<svg xmlns="http://www.w3.org/2000/svg" width="27px" height="57px" viewBox="0 0 27 57" fill="currentColor"><path d="M21.995,28.500 L-0.000,54.494 L3.000,56.994 L26.995,28.500 L3.000,0.006 L-0.000,2.506 L21.995,28.500 Z"></path></svg>'
-        ]
-      });
-    });
-  </script>
+  
 
         <style>
           .owl-carousel .item video {
